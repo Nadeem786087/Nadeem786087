@@ -1,100 +1,94 @@
-# Muhammad Nadeem
-
-**BIOINFORMATICS · COMPUTATIONAL ONCOLOGY · CANCER GENOMICS**
-
-*Understanding molecular signals. Evaluating predictive models. Building reproducible computational research.*
+&#x20;\<p align="center">   \<h1 align="center">Muhammad Nadeem\</h1>   \<strong>BIOINFORMATICS \&nbsp;·\&nbsp; COMPUTATIONAL ONCOLOGY \&nbsp;·\&nbsp; CANCER GENOMICS\</strong>   \<br/>   \<sub>Exploring molecular signals, predictive modelling and reproducible biomedical research.\</sub> \</p>
 
 ---
 
-### 01 / RESEARCH PROFILE
+### About
 
-**When does a molecular signal become meaningful evidence?**
+I am a recent Bioinformatics graduate from **Government College University Faisalabad, Pakistan**, interested in understanding cancer through computational and data-driven approaches.
 
-I am a recent Bioinformatics graduate from Government College University Faisalabad, Pakistan, interested in the intersection of **cancer genomics, computational biology and machine learning**.
+My developing research interests lie at the intersection of **cancer genomics, statistical modelling and machine learning**. I am particularly interested in how molecular features relate to cancer outcomes, whether they add information beyond clinical variables, and how reliably predictive models perform across independent cohorts.
 
-My research interests centre on understanding how molecular alterations relate to cancer outcomes, whether they provide predictive information beyond clinical variables, and how reliably computational models generalise across independent cohorts.
+I value rigorous evaluation, biological interpretation and reproducibility over impressive metrics alone.
 
-I value rigorous evaluation over impressive metrics, biological interpretation over computational complexity, and reproducibility over unsupported claims.
+### Research interests
 
-### 02 / RESEARCH INTERESTS
+| Cancer biology                       | Computational methods                    |
+| :----------------------------------- | :--------------------------------------- |
+| Cancer genomics & precision oncology | Survival analysis & prognostic modelling |
+| Somatic variation & NGS              | Machine learning & explainable AI        |
+| Multi-omics integration              | External validation & generalisability   |
+| Molecular biomarkers                 | Computational pathology                  |
 
-`Computational Oncology` · `Cancer Genomics` · `Precision Medicine`
+I am also interested in how the under-representation of South Asian populations in public cancer genomic datasets may influence the generalisability of molecular prediction models.
 
-`Somatic Variation` · `NGS Analysis` · `Multi-omics Integration`
+### Selected work
 
-`Survival Modelling` · `Biomarker Discovery` · `Explainable AI`
+**01 · Clinical–molecular prognostic modelling**
 
-`External Validation` · `Model Generalisability` · `Computational Pathology`
+[**ctdna-nsclc-survival →**](https://github.com/Nadeem786087/ctdna-nsclc-survival)
 
-**Emerging question:** How might the under-representation of South Asian populations in public cancer genomic datasets affect the transferability of molecular prediction models?
+\<sub>NSCLC · Circulating tumour DNA · Survival analysis · Model evaluation\</sub>
 
-### 03 / SELECTED PROJECTS
-
-**01 — Clinical–Molecular Prognostic Modelling**
-
-[ctdna-nsclc-survival ↗](https://github.com/Nadeem786087/ctdna-nsclc-survival)
-
-*Advanced NSCLC · ctDNA · Survival Analysis · Model Evaluation*
-
-Investigating the incremental prognostic value of circulating tumour DNA beyond clinical variables.
+Investigating whether plasma ctDNA contributes prognostic information beyond clinical variables.
 
 ---
 
-**02 — Breast Cancer Multi-omics Analysis**
+**02 · Breast cancer multi-omics**
 
-[BRCA-MultiOmics-Prognosis ↗](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)
+[**BRCA-MultiOmics-Prognosis →**](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)
 
-*Cancer Genomics · Multi-omics · Prognostic Modelling*
+\<sub>Cancer genomics · Molecular integration · Survival modelling\</sub>
 
-Exploring molecular feature integration and survival prediction across public breast cancer datasets.
-
----
-
-**03 — QuantaLeaf**
-
-[QuantaLeaf ↗](https://github.com/Nadeem786087/QuantaLeaf)
-
-*Quantum–Classical Machine Learning · Computer Vision · Interpretability*
-
-BSc final-year project exploring hybrid quantum–classical classification of potato leaf diseases.
-
-### 04 / TECHNICAL TOOLKIT
-
-| DOMAIN | TECHNOLOGIES |
-|:--|:--|
-| Programming | Python · R · Bash |
-| Data Science | NumPy · Pandas · Matplotlib · Seaborn |
-| Bioinformatics | NCBI SRA · Galaxy · SPAdes · Geneious |
-| Cancer Resources | cBioPortal · TCGA · METABRIC · GEO |
-| Machine Learning | Scikit-learn · TensorFlow · Keras · PyTorch |
-| Statistical Methods | Cox Regression · Survival Analysis · Bootstrap Evaluation |
-| Interpretability | SHAP · Grad-CAM · Permutation Importance |
-| Research Tools | Git · GitHub · Jupyter · Streamlit · Qiskit |
-
-*Tools reflect a combination of applied project experience and developing practical skills.*
-
-### 05 / EDUCATION & EXPERIENCE
-
-**BSc Bioinformatics**  
-Government College University Faisalabad, Pakistan  
-`2022 — 2026`
-
-**Cancer Genomics Intern** — GENOMAC Institute  
-`February — April 2026` · Remote
-
-**Machine Learning Intern** — K2X Tech  
-`July — September 2025`
-
-### 06 / RESEARCH OUTLOOK
-
-I am developing towards research in computational oncology, with particular interest in molecular biomarkers, robust prediction and the generalisability of computational models.
-
-I welcome opportunities for research training, scientific collaboration and further development in bioinformatics and computational cancer biology.
+Exploring the integration of molecular features and clinical variables for breast cancer outcome prediction.
 
 ---
 
-### LET'S CONNECT
+**03 · QuantaLeaf**
 
-[GitHub](https://github.com/Nadeem786087)　·　[LinkedIn](https://www.linkedin.com/in/mnadeembioinfo/)　·　[Email](mailto:muhmmad.nadeem.bioinfo@gmail.com)
+[**QuantaLeaf →**](https://github.com/Nadeem786087/QuantaLeaf)
 
-<sub>MUHAMMAD NADEEM · BIOINFORMATICS · PAKISTAN</sub>
+\<sub>Quantum–classical machine learning · Computer vision · Interpretability\</sub>
+
+Undergraduate project investigating hybrid quantum–classical classification of potato leaf diseases.
+
+### Technical toolkit
+
+**Programming**
+Python · R · Bash
+
+**Data science & machine learning**
+NumPy · Pandas · scikit-learn · TensorFlow · Keras · PyTorch
+
+**Bioinformatics & cancer resources**
+NCBI SRA · Galaxy · SPAdes · Geneious · cBioPortal · TCGA · METABRIC · GEO
+
+**Statistical analysis & interpretability**
+Cox regression · Survival analysis · Bootstrap evaluation · SHAP · Grad-CAM
+
+**Research development**
+Git · GitHub · Jupyter · Streamlit · Qiskit
+
+*Technologies represent a combination of applied project experience and developing practical skills.*
+
+### Education & experience
+
+**BSc Bioinformatics**
+Government College University Faisalabad, Pakistan · 2022–2026
+
+**Cancer Genomics Intern** — GENOMAC Institute
+Remote · February–April 2026
+
+**Machine Learning Intern** — K2X Tech
+July–September 2025
+
+### Looking ahead
+
+I am continuing to strengthen my foundations in bioinformatics, programming and statistical learning, with the goal of contributing to rigorous research in computational oncology.
+
+I welcome conversations about research training, scientific collaboration and opportunities to learn from interdisciplinary research groups.
+
+---
+
+\<p align="center">   \<a href="[https://github.com/Nadeem786087](https://github.com/Nadeem786087)">GitHub\</a>   \&nbsp; · \&nbsp;   \<a href="[https://www.linkedin.com/in/mnadeembioinfo/](https://www.linkedin.com/in/mnadeembioinfo/)">LinkedIn\</a>   \&nbsp; · \&nbsp;   \<a href="mailto\:muhmmad.nadeem.bioinfo\@gmail.com">Email\</a> \</p>
+
+\<p align="center">   \<sub>COMPUTATIONAL BIOLOGY · CANCER GENOMICS · REPRODUCIBLE RESEARCH\</sub> \</p>
