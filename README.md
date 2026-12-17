@@ -1,116 +1,60 @@
- <h1 align="center">Muhammad Nadeem</h1>
-
-<p align="center">
-  <strong>BIOINFORMATICS · COMPUTATIONAL ONCOLOGY · CANCER GENOMICS</strong>
+ <p align="center">
+  <strong>COMPUTATIONAL ONCOLOGY &nbsp;·&nbsp; CANCER GENOMICS &nbsp;·&nbsp; BIOINFORMATICS</strong>
 </p>
 
 <p align="center">
-  <em>Exploring molecular signals, predictive modelling and reproducible biomedical research.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Nadeem786087">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/mnadeembioinfo/">LinkedIn</a> ·
-  <a href="mailto:muhmmad.nadeem.bioinfo@gmail.com">Email</a>
+  <em>From molecular data to reliable biological insight.</em>
 </p>
 
 ---
 
-## About
+### Research
 
-I am a recent Bioinformatics graduate from **Government College University Faisalabad, Pakistan**, interested in understanding cancer through computational and data-driven approaches.
+I am a recent Bioinformatics graduate from **Government College University Faisalabad, Pakistan**, developing towards research in computational oncology.
 
-My developing research interests lie at the intersection of **cancer genomics, statistical modelling and machine learning**. I am particularly interested in how molecular features relate to cancer outcomes, whether they provide information beyond clinical variables, and how reliably predictive models generalise across independent cohorts.
+My central interest is understanding how genomic and molecular features relate to cancer outcomes, whether they add predictive information beyond clinical variables, and how reliably computational models perform across independent cohorts.
 
-I value rigorous evaluation over impressive metrics, biological interpretation over unnecessary complexity, and reproducibility over unsupported claims.
+I am particularly interested in **cancer genomics, prognostic modelling, multi-omics integration and model generalisability**. I also want to explore how population representation in public cancer datasets affects the transferability of molecular findings, particularly for under-represented populations.
 
-## Research interests
+### Selected work
 
-| Cancer biology | Computational methods |
+| Project | Research focus |
 |:--|:--|
-| Cancer genomics and precision oncology | Survival analysis and prognostic modelling |
-| Somatic variation and NGS | Machine learning and explainable AI |
-| Multi-omics integration | External validation and generalisability |
-| Molecular biomarkers | Computational pathology |
+| [**ctdna-nsclc-survival** ↗](https://github.com/Nadeem786087/ctdna-nsclc-survival) | Evaluating the additional prognostic value of plasma ctDNA beyond clinical variables in NSCLC. |
+| [**BRCA-MultiOmics-Prognosis** ↗](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis) | Exploring molecular feature integration for breast cancer survival modelling. |
+| [**QuantaLeaf** ↗](https://github.com/Nadeem786087/QuantaLeaf) | Undergraduate project in quantum–classical machine learning for potato leaf disease classification. |
 
-I am also interested in how the under-representation of South Asian populations in public cancer genomic datasets may affect the generalisability of molecular prediction models.
+### Methods & tools
 
-## Selected projects
+**Programming and data analysis:** Python, NumPy, Pandas
 
-**01 · Clinical–molecular prognostic modelling**
+**Bioinformatics:** NCBI SRA, Galaxy, SPAdes, Geneious
 
-[**ctdna-nsclc-survival →**](https://github.com/Nadeem786087/ctdna-nsclc-survival)
+**Cancer data resources:** cBioPortal, TCGA, METABRIC, GEO
 
-*NSCLC · Circulating tumour DNA · Survival analysis · Model evaluation*
+**Machine learning:** scikit-learn, TensorFlow, Keras, PyTorch
 
-Investigating whether plasma ctDNA provides additional prognostic information beyond clinical variables.
+**Statistical modelling:** Cox regression, survival analysis, bootstrap evaluation
 
----
+**Additional tools:** Qiskit, SHAP, Grad-CAM, Git, Jupyter, Streamlit
 
-**02 · Breast cancer multi-omics**
+*Selected tools from my project work and developing technical experience.*
 
-[**BRCA-MultiOmics-Prognosis →**](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)
+### Education & experience
 
-*Cancer genomics · Molecular integration · Survival modelling*
-
-Exploring molecular feature integration and breast cancer outcome prediction using public datasets.
-
----
-
-**03 · QuantaLeaf**
-
-[**QuantaLeaf →**](https://github.com/Nadeem786087/QuantaLeaf)
-
-*Quantum–classical machine learning · Computer vision · Interpretability*
-
-Undergraduate project investigating hybrid quantum–classical classification of potato leaf diseases.
-
-## Technical toolkit
-
-**Programming and data analysis**
-
-`Python` `R` `Bash` `NumPy` `Pandas`
-
-**Bioinformatics and cancer resources**
-
-`NCBI SRA` `Galaxy` `SPAdes` `Geneious` `cBioPortal` `TCGA` `METABRIC` `GEO`
-
-**Machine learning and deep learning**
-
-`Scikit-learn` `TensorFlow` `Keras` `PyTorch` `Qiskit`
-
-**Statistical analysis and interpretability**
-
-`Cox Regression` `Survival Analysis` `Bootstrap Evaluation` `SHAP` `Grad-CAM`
-
-**Research and development**
-
-`Git` `GitHub` `Jupyter` `Streamlit`
-
-*These technologies represent a combination of applied project experience and developing practical skills.*
-
-## Education
-
-**BSc Bioinformatics**  
-Government College University Faisalabad, Pakistan  
+**BSc Bioinformatics** — Government College University Faisalabad, Pakistan  
 2022–2026
 
-## Research experience
+**Cancer Genomics Intern** — GENOMAC Institute · Remote  
+February–April 2026
 
-**Cancer Genomics Intern** · GENOMAC Institute  
-Remote | February–April 2026
-
-**Machine Learning Intern** · K2X Tech  
+**Machine Learning Intern** — K2X Tech  
 July–September 2025
-
-## Looking ahead
-
-I am continuing to strengthen my foundations in bioinformatics, programming and statistical learning, with the goal of contributing to rigorous research in computational oncology.
-
-I welcome opportunities for research training, scientific collaboration and further development within interdisciplinary research environments.
 
 ---
 
 <p align="center">
-  <strong>COMPUTATIONAL BIOLOGY · CANCER GENOMICS · REPRODUCIBLE RESEARCH</strong>
+  <a href="https://www.linkedin.com/in/mnadeembioinfo/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:muhmmad.nadeem.bioinfo@gmail.com">Email</a>
 </p>
