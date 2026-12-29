@@ -5,6 +5,8 @@ BS Bioinformatics · Government College University Faisalabad, Pakistan
 
 I study how molecular measurements and biomedical images can inform cancer research. I am especially interested in two questions. When does a measurement become available, and how much does a model tell us about a patient or sample it has never seen?
 
+**Live demos** · [QuantaLeaf](https://quantaleaf-nadeem.streamlit.app/) · [Aqueous solubility](https://qsar-solubility-nadeem.streamlit.app/)
+
 ## Cancer genomics and computational oncology
 
 - [Plasma ctDNA and lung cancer survival](https://github.com/Nadeem786087/ctdna-nsclc-survival) · I examined delayed cohort entry and compared clinical and molecular survival models across hospitals. Exact blood draw times remain a limitation.
