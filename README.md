@@ -1,84 +1,25 @@
-<div align="center">
+# Muhammad Nadeem
 
-### COMPUTATIONAL ONCOLOGY · CANCER GENOMICS · PREDICTIVE MODELLING
+BS Bioinformatics · Government College University Faisalabad, Pakistan
 
-# From molecular signal to reliable cancer evidence.
+I study how well cancer survival models transfer between hospitals. A question that keeps coming up in my work is when a molecular measurement becomes available, and whether it still adds information after accounting for that timing.
 
-**I am interested in what makes a cancer-associated signal genuinely informative: whether it adds value beyond clinical context, holds up across cohorts, and can be interpreted in the light of its biological and statistical limitations.**
+## Selected work
 
-[Research projects](#selected-research) · [Research interests](#research-interests) · [Methods](#computational-toolkit)
+### [Plasma ctDNA and survival in advanced lung cancer](https://github.com/Nadeem786087/ctdna-nsclc-survival)
 
-</div>
+I examined how delayed cohort entry changes the interpretation of survival models. After restricting the analysis to 927 patients with usable observation intervals and nonnegative entry dates, the combined model had a C-index of 0.571 in Sydney, compared with 0.479 for the clinical model. The absolute performance and uncertainty around sampling time limit what can be inferred.
 
----
+### [Breast cancer prognosis across TCGA and METABRIC](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)
 
-## Research perspective
+In a cross-platform analysis, a compact molecular panel changed the METABRIC C-index from 0.589 to 0.595 over age alone. The confidence interval for the difference included zero. My next question is whether harmonised clinical covariates would change the comparison.
 
-Cancer datasets contain many molecular features associated with outcomes. Association alone, however, is not enough. My developing research focus is computational oncology: using bioinformatics, statistical learning and careful model evaluation to investigate the prognostic information carried by molecular data.
+### [QuantaLeaf · Undergraduate thesis](https://github.com/Nadeem786087/QuantaLeaf)
 
-I am particularly interested in **incremental prognostic value, external validation, cohort and platform differences, survival analysis, and biologically informed interpretation**. I aim to approach predictive modelling as a process of testing evidence—not simply maximising a performance metric.
+I compared classical and simulated quantum kernels on frozen ResNet50 features. On an imbalanced sample, the Pauli X model achieved 90% accuracy while missing all four healthy leaves. This motivated a second comparison with equal class counts.
 
-## Selected research
+## Background
 
-### 01 · Baseline plasma ctDNA and survival in advanced NSCLC
-**Does ctDNA add prognostic information beyond routine clinical variables?**
+My cancer genomics internship involved somatic variant annotation with ANNOVAR and Ensembl VEP. I work with Python, R and Linux and am interested in research assistant and graduate opportunities in computational oncology, survival analysis and tumour evolution.
 
-A public-cohort analysis comparing clinical, ctDNA and integrated survival models using ridge-penalised Cox regression. The project examines cross-validated discrimination, paired bootstrap uncertainty, time-dependent performance, calibration, decision-curve analysis and a geographic hold-out.
-
-**Key finding reported in the project:** the integrated model improved cross-validated C-index over the clinical baseline (approximately 0.65 to 0.70). The improvement in the MSK-to-Sydney hold-out was smaller and statistically uncertain. This distinction is central to the interpretation: promising internal performance does not, by itself, establish generalisability.
-
-[Explore the project →](https://github.com/Nadeem786087/ctdna-nsclc-survival)
-
-### 02 · Multi-omics modelling for breast cancer prognosis
-**Exploring whether molecular features improve prognosis estimates beyond clinical information.**
-
-An exploratory analysis involving public breast cancer resources, including TCGA-BRCA, METABRIC and GEO. The work investigates clinical and molecular feature integration, survival modelling and the consistency of findings across cohorts and endpoints.
-
-Reported results are mixed and endpoint-dependent; they do not establish a validated biomarker or successful validation across all cohorts. The project is presented as exploratory research, not as a publication or preprint.
-
-[Explore the project →](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)
-
-### 03 · QuantaLeaf
-**Quantum-classical methods for interpretable potato leaf disease classification.**
-
-My undergraduate final-year project explored ResNet50 feature extraction, PCA and Qiskit-based quantum-kernel simulation for plant disease image classification. It provided experience in feature representation, model comparison and interpretability workflows.
-
-This is a plant pathology project, included as evidence of computational breadth—not cancer research. The quantum experiments do not establish quantum advantage.
-
-[Explore the project →](https://github.com/Nadeem786087/QuantaLeaf)
-
-## Research interests
-
-**Primary focus**
-
-- Computational oncology and cancer genomics
-- Molecular and genomic biomarkers
-- Prognostic modelling and survival analysis
-- Incremental value beyond clinical baselines
-- External validation and model generalisability
-- Statistical learning for cancer research
-
-**Developing interests**
-
-- Multi-omics integration and cancer transcriptomics
-- Somatic variation and next-generation sequencing analysis
-- Explainable machine learning
-- Computational pathology
-
-## Computational toolkit
-
-**Programming and data analysis:** Python, R, Linux, Bash, Git/GitHub, pandas, NumPy, scikit-learn
-
-**Machine learning:** TensorFlow, Keras, statistical modelling, model evaluation, SHAP and Grad-CAM
-
-**Bioinformatics and cancer data:** Biopython, cBioPortal, TCGA/GDC, GEO, NCBI SRA, Galaxy, Geneious, ANNOVAR and Ensembl VEP
-
-My experience with these tools varies by project; this list reflects a combination of applied use and developing capability, not equal proficiency in every method.
-
-## Why this research matters to me
-
-I come from the Koh-e-Suleman region of South Punjab, Pakistan, and hope to contribute over the long term to stronger cancer research capacity and access to specialised oncology services in Taunsa and the wider Dera Ghazi Khan region. My immediate priority is rigorous research training; my longer-term ambition is to help build the scientific and institutional capacity that underserved communities need.
-
----
-
-<sub>Early-career research portfolio. Project findings are reported with their limitations; exploratory analyses should not be interpreted as clinical validation, clinical recommendations or peer-reviewed publications.</sub>
+[Email me](mailto:muhmmad.nadeem.bioinfo@gmail.com)
