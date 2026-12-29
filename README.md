@@ -1,21 +1,25 @@
 # Muhammad Nadeem
+
 BS Bioinformatics · Government College University Faisalabad, Pakistan
 
-I study whether molecular measurements improve predictions beyond routine clinical information. I am especially interested in what happens when a model is evaluated at another hospital.
+I study how well cancer survival models transfer between hospitals. A question that keeps coming up in my work is when a molecular measurement becomes available, and whether it still adds information after accounting for that timing.
 
-## Selected projects
+## Selected work
 
-**[Plasma ctDNA and survival in lung cancer](https://github.com/Nadeem786087/ctdna-nsclc-survival)**
-Adding ctDNA to clinical variables raised the mean five-fold C-index from 0.652 to 0.703. In a separate MSK-to-Sydney analysis, the estimated gain was smaller (+0.025) and its confidence interval included zero.
+### [Plasma ctDNA and survival in advanced lung cancer](https://github.com/Nadeem786087/ctdna-nsclc-survival)
 
-**[Breast cancer prognosis across cohorts](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)**
-I compared clinical models with models incorporating gene expression, mutations and copy-number changes. In METABRIC, the combined model reduced average prediction error over years 1–5 but did not improve overall survival ranking by C-index.
+I examined how delayed cohort entry changes the interpretation of survival models. After restricting the analysis to 927 patients with usable observation intervals and nonnegative entry dates, the combined model had a C-index of 0.571 in Sydney, compared with 0.479 for the clinical model. The absolute performance and uncertainty around sampling time limit what can be inferred.
 
-**[QuantaLeaf](https://github.com/Nadeem786087/QuantaLeaf)**
-My undergraduate thesis explored ResNet50 features, dimensionality reduction and simulated quantum kernels for potato leaf classification. The project taught me why model comparisons depend on how the evaluation data are selected.
+### [Breast cancer prognosis across TCGA and METABRIC](https://github.com/Nadeem786087/BRCA-MultiOmics-Prognosis)
 
-## Research interests
+In a cross-platform analysis, a compact molecular panel changed the METABRIC C-index from 0.589 to 0.595 over age alone. The confidence interval for the difference included zero. My next question is whether harmonised clinical covariates would change the comparison.
 
-I am interested in research assistant and graduate opportunities in computational oncology, survival analysis and tumour evolution. I work in Python and R and have experience with VCF annotation using ANNOVAR and Ensembl VEP.
+### [QuantaLeaf · Undergraduate thesis](https://github.com/Nadeem786087/QuantaLeaf)
 
-[Email](mailto:muhmmad.nadeem.bioinfo@gmail.com)
+I compared classical and simulated quantum kernels on frozen ResNet50 features. On an imbalanced sample, the Pauli X model achieved 90% accuracy while missing all four healthy leaves. This motivated a second comparison with equal class counts.
+
+## Background
+
+My cancer genomics internship involved somatic variant annotation with ANNOVAR and Ensembl VEP. I work with Python, R and Linux and am interested in research assistant and graduate opportunities in computational oncology, survival analysis and tumour evolution.
+
+[Email me](mailto:muhmmad.nadeem.bioinfo@gmail.com)
